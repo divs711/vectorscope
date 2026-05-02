@@ -137,6 +137,3 @@ Check:
 - backend is still running
 - the query request returns `200`
 
-## Internal Documentation
-
-For the deeper architecture and debugging guide, see [INTERNAL_GUIDE.md](/Users/divyanshsahu/Developer/VectorScope/INTERNAL_GUIDE.md).
